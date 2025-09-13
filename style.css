@@ -69,33 +69,50 @@
     opacity: 0.9;
   }
   
-  .about {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    padding: 60px 10%;
-    gap: 40px;
-    background: #fff;
-  }
-  .about-image img {
-    max-width: 500px;
-    width: 100%;
-    border-radius: 15px;
-    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-  }
-  .about-text {
-    flex: 1;
-  }
-  .about-text h3 {
-    font-size: 2rem;
-    margin-bottom: 15px;
-    color: #5e2ced;
-  }
-  .about-text p {
-    margin-bottom: 20px;
-    font-size: 1.1rem;
-    color: #555;
-  }
+.about {
+  display: flex;
+  align-items: center;
+  padding: 0; 
+  background: #fff;
+}
+
+.about-image {
+  flex: 1; 
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+.about-text {
+  flex: 1; 
+  padding: 60px; 
+}
+
+.about-text h3 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #5e2ced; 
+}
+
+.about-text p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.about-text .btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #5e2ced;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
   
   .services {
     text-align: center;
@@ -158,32 +175,60 @@
     box-shadow: 0 4px 20px rgba(0,0,0,0.1);
   }
   
-  .testimonials {
-    background: #f4f4f9;
-    padding: 60px 10%;
-    text-align: center;
-  }
-  .testimonials h3 {
-    font-size: 2rem;
-    margin-bottom: 40px;
-  }
-  .testimonial-list {
-    display: grid;
-    gap: 30px;
-  }
-  .testimonial-list blockquote {
-    background: #fff;
-    padding: 20px 30px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-    font-style: italic;
-  }
-  .testimonial-list cite {
-    display: block;
-    margin-top: 15px;
-    font-weight: bold;
-    color: #5e2ced;
-  }
+.testimonials {
+  background: #f4f4f9;
+  padding: 60px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.testimonial-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  max-width: 1000px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 2fr; 
+  gap: 40px;
+  align-items: start;
+}
+
+.testimonial-box h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+  text-align: left; 
+}
+
+.testimonial-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  text-align: left;
+}
+
+.testimonial-list blockquote {
+  margin: 0;
+  font-style: italic;
+}
+
+.testimonial-list p {
+  margin: 0;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.testimonial-list cite {
+  display: block;
+  margin-top: 8px;
+  font-weight: bold;
+  color: #5e2ced;
+  font-style: normal;
+}
   
   .partners {
     padding: 60px 10%;
